@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Dencia Reservation System</title>
+<style>
+    body { font-family: Arial,sans-serif; margin:0; background:#f5f5f5; }
+    header { background:#4a7c59; color:#fff; padding:20px; text-align:center; }
+    nav { background:#355843; padding:10px; display:flex; justify-content:center; gap:20px; }
+    nav a { color:white; text-decoration:none; font-weight:600; }
+    .container { padding:20px; max-width:1200px; margin:auto; }
+    .card { background:white; padding:20px; border-radius:10px; margin-bottom:20px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    input,select,textarea { width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:5px; }
+    button { padding:10px 20px; background:#4a7c59; color:white; border:none; border-radius:5px; cursor:pointer; font-weight:bold; }
+    button:hover { background:#355843; }
+    .room img { width:100%; border-radius:10px; height:200px; object-fit:cover; }
+    .dashboard-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    footer { background:#222; color:#fff; text-align:center; padding:10px; margin-top:20px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Casa Dencia Reservation System</h1>
+</header>
+
+<nav>
+<a href="#login">Login/Register</a>
+<a href="#rooms">Rooms</a>
+<a href="#booking">Book Now</a>
+<a href="#payment">Payment</a>
+<a href="#dashboard">User Dashboard</a>
+<a href="#admin">Admin Dashboard</a>
+<a href="#receipt">Receipt</a>
+</nav>
+
+<div class="container">
+
+<!-- LOGIN / REGISTER -->
+<div class="card" id="login">
+<h2>User Login / Registration</h2>
+<input type="text" placeholder="Full Name">
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Password">
+<button>Login</button>
+<button>Create Account</button>
+</div>
+
+<!-- ROOM LISTINGS -->
+<div class="card" id="rooms">
+<h2>Browse Rooms</h2>
+<div class="dashboard-cards">
+<div class="card room">
+<img src="https://via.placeholder.com/500x250" alt="Deluxe Room">
+<h3>Deluxe Room</h3>
+<p>₱2,000 / night · 2 guests</p>
+<button>Check Availability</button>
+</div>
+<div class="card room">
+<img src="https://via.placeholder.com/500x250" alt="Family Room">
+<h3>Family Room</h3>
+<p>₱3,500 / night · 4 guests</p>
+<button>Check Availability</button>
+</div>
+<div class="card room">
+<img src="https://via.placeholder.com/500x250" alt="Suite">
+<h3>Suite</h3>
+<p>₱5,000 / night · 2 guests</p>
+<button>Check Availability</button>
+</div>
+</div>
+</div>
+
+<!-- BOOKING -->
+<div class="card" id="booking">
+<h2>Reserve a Room</h2>
+<label>Check-in Date:</label>
+<input type="date">
+<label>Check-out Date:</label>
+<input type="date">
+<label>Guests:</label>
+<input type="number" min="1">
+<label>Room Type:</label>
+<select>
+<option>Deluxe Room</option>
+<option>Family Room</option>
+<option>Suite</option>
+</select>
+<button>Calculate Price</button>
+<button>Confirm Booking</button>
+</div>
+
+<!-- PAYMENT -->
+<div class="card" id="payment">
+<h2>Payment Options</h2>
+<select>
+<option>GCash</option>
+<option>Bank Transfer</option>
+<option>Cash on Arrival</option>
+</select>
+<label>Upload Proof of Payment:</label>
+<input type="file">
+<button>Submit Payment</button>
+</div>
+
+<!-- USER DASHBOARD -->
+<div class="card" id="dashboard">
+<h2>User Dashboard</h2>
+<p>Bookings will appear here (Pending, Confirmed, Completed)</p>
+<div class="dashboard-cards">
+<div class="card">
+<p>Deluxe Room | Check-in: 2025-12-10 | Status: Pending</p>
+</div>
+<div class="card">
+<p>Family Room | Check-in: 2025-12-20 | Status: Confirmed</p>
+</div>
+</div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div class="card" id="admin">
+<h2>Admin Dashboard</h2>
+<p>Daily Reservations: 5</p>
+<p>Weekly Reservations: 20</p>
+<p>Monthly Revenue: ₱50,000</p>
+<button>Manage Rooms</button>
+<button>Manage Customers</button>
+</div>
+
+<!-- RECEIPT / INVOICE -->
+<div class="card" id="receipt">
+<h2>Receipt / Invoice</h2>
+<p>Download your invoice below:</p>
+<button>Download PDF</button>
+</div>
+
+</div>
+
+<footer>
+Casa Dencia © 2025 | Reservation System
+</footer>
+
+</body>
+</html>
